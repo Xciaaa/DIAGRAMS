@@ -23,7 +23,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="YPkq2s5-LHq1_Ug677Gn-3" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;fontSize=15;" value="IsActive?" vertex="1">
+        <mxCell id="YPkq2s5-LHq1_Ug677Gn-3" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;fontSize=15;" value="DispenserBusy?" vertex="1">
           <mxGeometry height="100" width="185" x="352.5" y="130" as="geometry" />
         </mxCell>
         <mxCell id="YPkq2s5-LHq1_Ug677Gn-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;fontSize=15;" value="Abort Operation&lt;br&gt;Return &quot;Busy&quot; Error" vertex="1">
