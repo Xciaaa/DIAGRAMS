@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="5Spsr9nDnHugUlKpXUzW">
-    <mxGraphModel dx="2554" dy="936" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2028" dy="648" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -117,10 +117,10 @@
         <mxCell id="BnQNMIeu7jfh3SMuSvUH-183" edge="1" parent="1" source="BnQNMIeu7jfh3SMuSvUH-180" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="BnQNMIeu7jfh3SMuSvUH-182">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="BnQNMIeu7jfh3SMuSvUH-180" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Radio Frequency&lt;br&gt;(Text Message)" vertex="1">
+        <mxCell id="BnQNMIeu7jfh3SMuSvUH-180" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="GSM/SMS ALERT" vertex="1">
           <mxGeometry height="60" width="80" x="-111" y="500" as="geometry" />
         </mxCell>
-        <mxCell id="BnQNMIeu7jfh3SMuSvUH-182" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Cell Tower" vertex="1">
+        <mxCell id="BnQNMIeu7jfh3SMuSvUH-182" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="User Mobile Phone" vertex="1">
           <mxGeometry height="60" width="80" x="-111" y="580" as="geometry" />
         </mxCell>
         <mxCell id="IxTsPaExZnFvEy-VVD3w-4" edge="1" parent="1" source="BnQNMIeu7jfh3SMuSvUH-184" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="BnQNMIeu7jfh3SMuSvUH-189">
