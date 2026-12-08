@@ -1,10 +1,10 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="Bl7hGxJrS1ZM6rctfpc-">
-    <mxGraphModel dx="2049" dy="1126" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2438" dy="1340" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="YPkq2s5-LHq1_Ug677Gn-2" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;perimeter=ellipsePerimeter;fontSize=15;" value="Start: Dispense Cycle" vertex="1">
+        <mxCell id="YPkq2s5-LHq1_Ug677Gn-2" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;perimeter=ellipsePerimeter;fontSize=15;" value="Start" vertex="1">
           <mxGeometry height="40" width="200" x="345" y="50" as="geometry" />
         </mxCell>
         <mxCell id="YPkq2s5-LHq1_Ug677Gn-24" edge="1" parent="1" source="YPkq2s5-LHq1_Ug677Gn-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="YPkq2s5-LHq1_Ug677Gn-6">
@@ -23,32 +23,36 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="YPkq2s5-LHq1_Ug677Gn-3" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;fontSize=15;" value="DispenserBusy?" vertex="1">
+        <mxCell id="YPkq2s5-LHq1_Ug677Gn-3" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;fontSize=15;" value="Is the system&lt;br&gt;&amp;nbsp;currently busy?" vertex="1">
           <mxGeometry height="100" width="185" x="352.5" y="130" as="geometry" />
         </mxCell>
-        <mxCell id="YPkq2s5-LHq1_Ug677Gn-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;fontSize=15;" value="Abort Operation&lt;br&gt;Return &quot;Busy&quot; Error" vertex="1">
+        <mxCell id="YPkq2s5-LHq1_Ug677Gn-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;fontSize=15;" value="Stop Operation" vertex="1">
           <mxGeometry height="50" width="160" x="610" y="155" as="geometry" />
         </mxCell>
         <mxCell id="YPkq2s5-LHq1_Ug677Gn-21" edge="1" parent="1" source="YPkq2s5-LHq1_Ug677Gn-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.497;entryY=-0.041;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="YPkq2s5-LHq1_Ug677Gn-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="YPkq2s5-LHq1_Ug677Gn-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;fontSize=15;" value="Lock Gate Servo &amp;amp; Home Stepper" vertex="1">
-          <mxGeometry height="50" width="160" x="365" y="270" as="geometry" />
+        <mxCell id="YPkq2s5-LHq1_Ug677Gn-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;fontSize=15;" value="Prepare Machine:&lt;br&gt;Reset mechanical parts to starting position" vertex="1">
+          <mxGeometry height="60" width="160" x="365" y="273" as="geometry" />
         </mxCell>
-        <mxCell id="YPkq2s5-LHq1_Ug677Gn-9" edge="1" parent="1" source="YPkq2s5-LHq1_Ug677Gn-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="YPkq2s5-LHq1_Ug677Gn-8" value="">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="YPkq2s5-LHq1_Ug677Gn-9" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="YPkq2s5-LHq1_Ug677Gn-8" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="445" y="406" as="sourcePoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="YPkq2s5-LHq1_Ug677Gn-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;fontSize=15;" value="Rotate Carousel to Target Slot" vertex="1">
-          <mxGeometry height="50" width="160" x="365" y="350" as="geometry" />
+          <mxGeometry height="50" width="160" x="365" y="362" as="geometry" />
         </mxCell>
-        <mxCell id="YPkq2s5-LHq1_Ug677Gn-29" edge="1" parent="1" source="YPkq2s5-LHq1_Ug677Gn-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="YPkq2s5-LHq1_Ug677Gn-10">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="YPkq2s5-LHq1_Ug677Gn-29" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="YPkq2s5-LHq1_Ug677Gn-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="445" y="488" as="sourcePoint" />
+          </mxGeometry>
         </mxCell>
-        <mxCell id="YPkq2s5-LHq1_Ug677Gn-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;fontSize=15;" value="Execute Dispense Stroke (Servo 1)" vertex="1">
-          <mxGeometry height="50" width="160" x="365" y="430" as="geometry" />
+        <mxCell id="YPkq2s5-LHq1_Ug677Gn-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;fontSize=15;" value="Execute Dispense Mechanism(Servo 1)" vertex="1">
+          <mxGeometry height="50" width="160" x="365" y="438" as="geometry" />
         </mxCell>
-        <mxCell id="YPkq2s5-LHq1_Ug677Gn-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;fontSize=15;" value="Retract &amp;amp; Dynamic Wiggle (Servo 1)" vertex="1">
-          <mxGeometry height="50" width="160" x="365" y="510" as="geometry" />
+        <mxCell id="YPkq2s5-LHq1_Ug677Gn-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;fontSize=15;" value="Shake and Wiggle Loose (Servo 1)" vertex="1">
+          <mxGeometry height="50" width="160" x="365" y="518" as="geometry" />
         </mxCell>
         <mxCell id="YPkq2s5-LHq1_Ug677Gn-33" edge="1" parent="1" source="YPkq2s5-LHq1_Ug677Gn-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="YPkq2s5-LHq1_Ug677Gn-14">
           <mxGeometry relative="1" as="geometry" />
@@ -59,7 +63,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="YPkq2s5-LHq1_Ug677Gn-11" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;fontSize=15;" value="Pill Drop Verified?&lt;br&gt;(LDR Beam Cut)" vertex="1">
-          <mxGeometry height="100" width="185" x="353" y="590" as="geometry" />
+          <mxGeometry height="100" width="185" x="353" y="598" as="geometry" />
         </mxCell>
         <mxCell id="YPkq2s5-LHq1_Ug677Gn-36" edge="1" parent="1" source="YPkq2s5-LHq1_Ug677Gn-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="YPkq2s5-LHq1_Ug677Gn-13">
           <mxGeometry relative="1" as="geometry" />
@@ -69,12 +73,13 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="YPkq2s5-LHq1_Ug677Gn-43" edge="1" parent="1" source="YPkq2s5-LHq1_Ug677Gn-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="YPkq2s5-LHq1_Ug677Gn-8">
+        <mxCell id="YPkq2s5-LHq1_Ug677Gn-43" edge="1" parent="1" source="YPkq2s5-LHq1_Ug677Gn-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="80" y="730" />
-              <mxPoint x="80" y="455" />
+              <mxPoint x="80" y="738" />
+              <mxPoint x="80" y="463" />
             </Array>
+            <mxPoint x="365" y="463" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="YPkq2s5-LHq1_Ug677Gn-44" connectable="0" parent="YPkq2s5-LHq1_Ug677Gn-43" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" value="YES: Retry Dispense" vertex="1">
@@ -82,14 +87,14 @@
             <mxPoint x="22" y="-1" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="YPkq2s5-LHq1_Ug677Gn-12" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;fontSize=15;" value="Attempt &amp;lt; 2?&lt;div&gt;(Max 2 tries)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="100" width="185" x="100" y="680" as="geometry" />
+        <mxCell id="YPkq2s5-LHq1_Ug677Gn-12" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;fontSize=15;" value="&lt;font&gt;Is this the first&lt;br&gt;&amp;nbsp;attempt?&lt;br&gt;&lt;/font&gt;&lt;div&gt;&lt;font&gt;(Max 2 tries)&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="185" x="100" y="688" as="geometry" />
         </mxCell>
         <mxCell id="YPkq2s5-LHq1_Ug677Gn-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;fontSize=15;" value="Dispense Failed&lt;br&gt;(Log Missed / Buzzer alert)" vertex="1">
-          <mxGeometry height="50" width="160" x="112.5" y="840" as="geometry" />
+          <mxGeometry height="50" width="160" x="112.5" y="848" as="geometry" />
         </mxCell>
-        <mxCell id="YPkq2s5-LHq1_Ug677Gn-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;fontSize=15;" value="Trigger Gate Trap Releas&lt;br&gt;(Servo 2)" vertex="1">
-          <mxGeometry height="50" width="160" x="365.5" y="730" as="geometry" />
+        <mxCell id="YPkq2s5-LHq1_Ug677Gn-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;fontSize=15;" value="Release Pill to Dispensing area&lt;br&gt;(Servo 2)" vertex="1">
+          <mxGeometry height="50" width="160" x="365.5" y="738" as="geometry" />
         </mxCell>
         <mxCell id="YPkq2s5-LHq1_Ug677Gn-38" edge="1" parent="1" source="YPkq2s5-LHq1_Ug677Gn-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="YPkq2s5-LHq1_Ug677Gn-17">
           <mxGeometry relative="1" as="geometry" />
@@ -99,27 +104,27 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="YPkq2s5-LHq1_Ug677Gn-40" edge="1" parent="1" source="YPkq2s5-LHq1_Ug677Gn-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="YPkq2s5-LHq1_Ug677Gn-10">
-          <mxGeometry relative="1" x="0.0022" as="geometry">
+        <mxCell id="YPkq2s5-LHq1_Ug677Gn-40" edge="1" parent="1" source="YPkq2s5-LHq1_Ug677Gn-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="YPkq2s5-LHq1_Ug677Gn-8">
+          <mxGeometry relative="1" x="-0.1444" as="geometry">
             <Array as="points">
-              <mxPoint x="590" y="865" />
-              <mxPoint x="590" y="535" />
+              <mxPoint x="600" y="873" />
+              <mxPoint x="600" y="463" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="YPkq2s5-LHq1_Ug677Gn-41" connectable="0" parent="YPkq2s5-LHq1_Ug677Gn-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" value="YES: Next Pill" vertex="1">
-          <mxGeometry relative="1" x="0.1595" y="1" as="geometry">
+          <mxGeometry relative="1" x="-0.0091" y="1" as="geometry">
             <mxPoint y="32" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="YPkq2s5-LHq1_Ug677Gn-15" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;fontSize=15;" value="More Pills in Qty?&lt;br&gt;(Pill &amp;lt; Quantity)" vertex="1">
-          <mxGeometry height="100" width="185" x="353" y="815" as="geometry" />
+        <mxCell id="YPkq2s5-LHq1_Ug677Gn-15" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;fontSize=15;" value="Are more pills needed&lt;br&gt;&amp;nbsp;for this dose?" vertex="1">
+          <mxGeometry height="100" width="185" x="353" y="823" as="geometry" />
         </mxCell>
         <mxCell id="YPkq2s5-LHq1_Ug677Gn-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;roundedPerimeter=1;fontSize=15;" value="Post-Dispense Home &amp;amp; Completion" vertex="1">
-          <mxGeometry height="50" width="160" x="365.5" y="950" as="geometry" />
+          <mxGeometry height="50" width="160" x="365.5" y="958" as="geometry" />
         </mxCell>
-        <mxCell id="YPkq2s5-LHq1_Ug677Gn-19" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;perimeter=ellipsePerimeter;fontSize=15;" value="END: Return to Idle" vertex="1">
-          <mxGeometry height="40" width="200" x="345.5" y="1030" as="geometry" />
+        <mxCell id="YPkq2s5-LHq1_Ug677Gn-19" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;perimeter=ellipsePerimeter;fontSize=15;" value="END" vertex="1">
+          <mxGeometry height="40" width="200" x="345.5" y="1038" as="geometry" />
         </mxCell>
         <mxCell id="YPkq2s5-LHq1_Ug677Gn-28" edge="1" parent="1" source="YPkq2s5-LHq1_Ug677Gn-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=15;" target="YPkq2s5-LHq1_Ug677Gn-3">
           <mxGeometry relative="1" as="geometry" />
